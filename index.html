@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"> 
+  <head>
+  <meta charset="UTF-8">
+  <meta name="description" content="music website">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="website, music, html, css">
+  <meta http-equiv="X-UA Compatible" content="ie-edge">
+  <meta http-equiv="X-UA Compatible" content="IE=7">
+  <title>Music Website</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="icon" href="img/musica.png" type="image/png">
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="navbar">
+        <img src="img/logo.png" alt="logo">
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">SPECIFICATIONS</a></li>
+          <li><a href="#">PRODUCTS</a></li>
+          <li><a href="https://github.com/LauraScorsafava1">CONNECT</a></li>
+        </ul>
+      </div>
+      <div class="content">
+        <div class="left-col">
+          <h1>THE <br> REAL <br> SOUND</h1>
+        </div>
+        <div class="right-col">
+          <p>Click here to Listen</p>
+          <img src="img/play.png" alt="Play simbol" id="icon">
+        </div>
+      </div>
+    </div>
+
+    <audio id="mySong" src="audio/Elizabeth Gillies - _You Don't Know Me_ - Official Lyric Video.mp4" type="audio/mp3"></audio>
+
+    <script>
+      var mySong = document.getElementById("mySong");
+      var icon = document.getElementById("icon");
+      icon.onclick = function () {
+        if(mySong.paused) {
+          mySong.play();
+          icon.src = "img/pause.png";
+        } else {
+          mySong.pause();
+          icon.src = "img/play.png";
+        }
+      }
+    </script>
+
+  </body>
+
+  </html>
